@@ -1,0 +1,23 @@
+---
+title: "Using smartphone LIDAR to quantify mangrove's stilt root structure and assess its nature-based coastal defence potential"
+type: "article"
+author: "Pelckmans et al."
+year: "2027"
+publication: "Coastal Engineering"
+preprint: ""
+doi: "https://doi.org/10.1016/j.coastaleng.2026.105212"
+materials: ""
+toc: false
+categories:
+  - In-situ
+  - Mangroves
+  - LIDAR
+---
+
+## Citation
+
+> Pelckmans, I., Vermeulen, B., Belliard, J.-P., **Gourgue, O.**, De Sloover, G., Yoshikai, M., Schoutens, K., Espinoza-Celi, M.-E., Dominguez-Granda, L.E., Temmerman, S. (2027), Using smartphone LIDAR to quantify mangrove's stilt root structure and assess its nature-based coastal defence potential, *Coastal Engineering*, 215, 105212.
+
+## Abstract
+
+Mangrove conservation and restoration are increasingly implemented for nature-based coastal defence. Mangrove stems and above-ground root systems attenuate wind waves, tidal currents and storm surge heights, by exerting drag on water flow. This drag scales directly with the underwater frontal area of the mangrove structures, defined as the projected plant surface area in the vertical plane perpendicular to the flow. However, existing field methods to quantify frontal area are often time-consuming, require expensive equipment that is difficult to deploy on typically unstable mangrove soils, or provide only coarse estimates. Here, we present a method that avoids these limitations, using a LiDAR-equipped smartphone to generate detailed 3D reconstructions of the stilt root systems of *Rhizophora mangle*, enabling direct quantification of their frontal area. The resulting frontal area estimates are among the highest reported for mangroves and provide realistic drag estimates, supported by a strong agreement between modelled and observed tidal water levels along a 400 m cross-shore transect through a mangrove forest. This approach provides an accurate, low-cost, and time-efficient method to quantify frontal area in *Rhizophora*-dominated mangroves, allowing improved parameterization of mangrove drag in hydrodynamic and coastal flood models, as such assisting the assessment of nature-based coastal defence programs using mangroves. This method is also promising for potential broader applications, such as assessments of carbon stocks in mangrove biomass and monitoring of the success rate of mangrove afforestation or restoration projects.
