@@ -1,5 +1,11 @@
 # ECOMOD latest updates
 
+## November 2026
+### World Conference on Marine Biodiversity 2026 (Nov, 17 - 20)
+Bruges hosted the 7th [World Conference on Marine Biodiversity](https://www.wcmb2026.org/), organised by the Flanders Marine Institute [VLIZ](https://vliz.be/en). On November 18th, Léo Barbut presented the talk "eDNA transport modelling: why decay matters", co-authored with Nergiz Dukan and Marie Verheye. The talk showed that the assumed eDNA decay rate is the main source of uncertainty in this approach. Published half-lives range from about one hour to several days. In our simulations, the decay rate explained more than half of the variability in the distance to origin, far more than season, location and tide combined. Measuring eDNA decay in North Sea water for the species targeted by the Marine Strategy Framework Directive (MSFD) is therefore a key step towards reliable eDNA-based monitoring. Well done Léo!
+
+![](/images/news/WCMB2026.jpg){width=400}
+
 ## October 2026
 ### Offshore Wind PhD Day (Oct, 27)
 Pauline attended the 2nd edition of the [Belgian Offshore Wind PhD Day](https://www.owi-lab.be/academy-news/offshore-wind-phd-day-2026-recap-from-research-expertise-to-offshore-wind-careers) combined with the [Wind Energy Technology Summit](https://www.sirris.be/en/agenda/wind-energy-technology-summit-2026) in Ghent. The event, organized by [OWI-lab](https://www.owi-lab.be/), brought together PhD students and industrials working in the field of offshore wind energy. Pauline presented her PhD project as part as the poster session, focusing on modelling the impacts of floating solar panels co-located with offshore wind farms.
