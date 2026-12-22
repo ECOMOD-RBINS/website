@@ -41,6 +41,7 @@ Nathan Terseleer is a marine ecosystem modeler who integrates process-based nume
 ## Projects
 - [BG-PART](/projects/BG-PART/): BioGeochemical PARTicle interactions and feedback loops on the Belgian Continental Shelf.
 - [COHERENS](/tools/COHERENS/): COupled Hydrodynamical-Ecological model for REgioNal and Shelf seas.
+- [CAFEINE](/projects/CAFEINE/): CArbon Fate and Export In the North sEa.
 
 ## Publications
 - Lopez, L. L., Degrendele, K., Roche, M., Barette, F., Van Lancker, V., **Terseleer, N.**, & De Backer, A. (2025). Macrobenthos and morpho-sedimentary recovery dynamics in areas following aggregate extraction cessation. Marine Pollution Bulletin, 218, 118184.
