@@ -31,7 +31,7 @@ This project aims to enhance the understanding and sustainable management of coa
 
 ## Team members involved
 
-[Geneviève Lacroix](/posts/members/GL)
+[Geneviève Lacroix](/posts/members/GL) -- Amoussou Sylvain Gozingan (volunteer)
 
 ## ECOMOD tasks and responsabilities
 
@@ -65,10 +65,13 @@ The policy brief of the project SHRIMP-I can be downloaded here: [Policy brief S
   - Presse écrite. [La Nation](https://lanation.bj/environnement/gestion-durable-des-ressources-halieutiques-des-resultats-de-recherches-dinstituts-devoiles) : Gestion durable des ressources halieutiques: Des résultats de recherches d’instituts dévoilés 
 
 - ### Peer-reviewed publications
-  - Sintondji S.W., Gozingan A.S., Sohou Z., Taymans M., Baetens K., Lacroix G., Fiogbé E.D. 2022. Prediction of the distribution of shrimp species found in southern Benin through the lake Nokoué-Ocean complex. Journal of Aquaculture, Marine Biology & Ecology, JAMBE-116. Doi: 10.37722/JAMBE.2022201.
-  - Sintondji S.W., Sohou Z., Baetens K., Lacroix G., Fiogbé E.D. 2022. Characterization of a West African coastal lagoon system: Case of Lake Nokoué with its inlet (Cotonou, South Benin). Ecologies 2022, 3: 467-479. Doi: 10.3390/ecologies3040033
-  - Sintondji S.W., Sohou Z., Goussanou A., Godome T., Baetens K., Lacroix G., Fiogbé E.D. 2023. Distribution model of shrimp species in lake Nokoué, southern Benin West Africa. Crustaceana 96(7): 605-625. Doi: 10.1163/15685403-bja1030
-  - Amoussou Sylvain Gozingan, Zacharie Sohou, Katrijn Baetens, Frédéric Bonou, Ezinvi Baloïtcha, Olivier Gourgue, Hugo Romanelli, Arthur Capet, Geneviève Lacroix. A 3D numerical baroclinic application of the COHERENS model in the Gulf of Guinea, West Africa. Regional Studies in Marine Science, 79: 103811. https://doi.org/10.1016/j.rsma.2024.103811
+  - Sintondji S.W., Gozingan A.S., Sohou Z., Taymans M., Baetens K., Lacroix G., Fiogbé E.D. 2022. Prediction of the distribution of shrimp species found in southern Benin through the lake Nokoué-Ocean complex. Journal of Aquaculture, Marine Biology & Ecology, JAMBE-116. [DOI](https://doi.org/10.37722/JAMBE.2022201)
+  - Sintondji S.W., Sohou Z., Baetens K., Lacroix G., Fiogbé E.D. 2022. Characterization of a West African coastal lagoon system: Case of Lake Nokoué with its inlet (Cotonou, South Benin). Ecologies 2022, 3: 467-479. [DOI](https://www.mdpi.com/2673-4133/3/4/33)
+  - Sintondji S.W., Sohou Z., Goussanou A., Godome T., Baetens K., Lacroix G., Fiogbé E.D. 2023. Distribution model of shrimp species in lake Nokoué, southern Benin West Africa. Crustaceana 96(7): 605-625. [DOI](https://doi.org/10.1163/15685403-bja10304)
+  - Gozingan A.S., Sohou Z., Baetens K., Bonou F., Baloïtcha E., Gourgue O., Romanelli H., Capet A., Lacroix G. 2024. A 3D numerical baroclinic application of the COHERENS model in the Gulf of Guinea, West Africa. Regional Studies in Marine Science, 79: 103811. [DOI](https://doi.org/10.1016/j.rsma.2024.103811)
+  - Sintondji S.W., Sohou Z., Baetens K., Lacroix G., Fiogbé E.D. 2024. Growth and reproduction of the shrimp population in a lagoon system in southern Benin (West Africa). Crustaceana, 97(1-2): 61-82. [DOI](https://doi.org/10.1163/15685403-bja10354)
+  - Gozingan A.S., Sohou Z., Barbut L., Gourgue O., Bonou F., Baloïtcha E., Lacroix G. 2026. Gulf of Guinea shrimp larvae can enter Nokoué lagoon by passive transport. Ecological Modelling, 519, 111637. [DOI](https://doi.org/10.1016/j.ecolmodel.2026.111637)
+  - Sintondji W.S., Sohou Z., Vodounnou J.V., Zounon Y., Dine Liady M.N., Lacroix G. 2026. Towards suatainable shrimp fisheries in a West Africa Lagoon: Gear efficiency in the Nokoué Lagoon with its inlet. Aquaculture, Fish and Fisheries: 6(6): e70367. [DOI](https://doi.org/10.1002/aff2.70367)
   
 - ### Oral presentations
   - Sintondji W., Gozingan S., Sohou Z., Baetens K., Lacroix G., Fiogbé E.D. 2021. Influence of precipitation events on the temperature of the surface waters of lake Nokoué, Benin.  Xème édition des Journées Scientifiques du Centre Béninois de le Recherche Scientifique et de l'Innovation (CBRSI), Cotonou (BJ), online, 28 - 30 June 2021
