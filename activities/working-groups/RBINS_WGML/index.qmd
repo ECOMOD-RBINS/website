@@ -28,6 +28,5 @@ In response to the rapid advancements in artificial intelligence and its transfo
 
 ## Team members involved
 
-- [Florian Ricour](/posts/members/FR)</br>
 - [Léo Barbut](/posts/members/LB)</br>
 - [Stéphanie Ponsar](/posts/members/SP)
