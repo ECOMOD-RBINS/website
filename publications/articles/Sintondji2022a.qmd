@@ -5,7 +5,7 @@ author: "Sintondji et al."
 year: "2022"
 publication: "Journal of Aquaculture, Marine Biology & Ecology"
 preprint: ""
-doi: "https://kosmospublishers.com/prediction-of-the-distribution-of-shrimp-species-found-in-southern-benin-through-the-lake-nokoue-ocean-complex/"
+doi: "https://doi.org/10.37722/JAMBE.2022201"
 materials: ""
 toc: false
 categories:
