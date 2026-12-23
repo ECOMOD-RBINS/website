@@ -5,7 +5,7 @@ author: "Suciati et al."
 year: "2024"
 publication: "Journal of Physics: Conference Series"
 preprint: ""
-doi: "https://iopscience.iop.org/article/10.1088/1742-6596/2916/1/012018"
+doi: "https://doi.org/10.1088/1742-6596/2916/1/012018"
 materials: ""
 toc: false
 categories:
