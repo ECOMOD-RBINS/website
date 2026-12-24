@@ -3,7 +3,7 @@ title: "Control of simulated ocean ecosystem indicators by biogeochemical observ
 type: "article"
 author: "Ciavatta et al."
 year: "2025"
-publication: ""
+publication: "Progress in Oceanography"
 preprint: ""
 doi: "https://doi.org/10.1016/j.pocean.2024.103384"
 materials: ""
