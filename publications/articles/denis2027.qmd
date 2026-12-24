@@ -1,0 +1,25 @@
+---
+title: "Floating solar structures support suspension-feeder activity and alter carbon dynamics in an offshore wind farm"
+type: "article"
+author: "Denis et al."
+year: "2027"
+publication: "Marine Environment Research"
+preprint: ""
+doi: "https://doi.org/10.1016/j.marenvres.2026.108635"
+materials: ""
+toc: false
+categories:
+  - Offshore renewable energy
+  - Modeling
+  - COHERENS
+  - North Sea
+  - Biogeochemistry
+---
+
+## Citation
+
+> **Denis, P.**, Desmit, X., Ong, E.Z., **Ricour, F.**, Vanaverbeke, J., Kerkhove, T.R.H., **Capet, A.** (2027), Floating solar structures support suspension-feeder activity and alter carbon dynamics in an offshore wind farm. *Marine Environmental Research*, 225, 108635.
+
+## Abstract
+
+Among emerging offshore renewable energy technologies, offshore floating photovoltaic installations (OFPV) are attracting growing interest for their potential contribution to the global energy transition. This study investigates the biogeochemical impacts of OFPV deployment within a Belgian offshore wind farm (OWF). A coupled GOTM–FABM-BGC model, including a filtration module, was used to simulate a 1D water column representative of the OWF area. The model accounts for biofouling by the dominant suspension feeder, the blue mussel *Mytilus edulis*, whose seasonal physiological traits were derived from laboratory measurements and incorporated as model inputs. Four scenarios, from no structures to combined wind turbines and dense OFPV deployment, were simulated to assess impacts on biogeochemical processes. Model simulations indicate that OFPV-associated biofouling affects net primary production, organic matter transfer between pelagic and benthic compartments, and plankton biomass, with potential consequences for higher trophic levels. Zooplankton biomass shows strong declines, as predation from mussels is compounded by competition for food resources whereas phytoplankton biomass loss is partly offset by mussel nutrient release. Responses of pelagic and benthic systems appear highly sensitive to two key parameters: faecal pellet lability, which controls the direction of biogeochemical trends, and mussel biomass, which amplifies their magnitude. Increases in phytoplankton biomass and net primary production occur only when faecal pellets are predominantly labile, whereas refractory pellets result in opposite trends. These conditional scenario outcomes highlight the importance of faecal pellet composition and mussel biomass in determining the ecosystem impacts of OFPV. Sensitivity analyses revealed a strong response of zooplankton standing stock to mussel biomass, with substantial reduction under the highest biomass scenario. This result suggests the existence of a tipping point beyond which filtration pressure may bear significant impacts, and highlights the potential of the model to prioritise research needs to safeguard future offshore renewable energy deployment.
