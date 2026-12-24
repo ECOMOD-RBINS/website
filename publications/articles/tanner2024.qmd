@@ -1,0 +1,22 @@
+---
+title: "Fish movement"
+type: "book chapter"
+author: "Tanner et al."
+year: "2024"
+publication: "In: Ecology of Marine Fish"
+preprint: ""
+doi: "https://doi.org/10.1016/B978-0-323-99036-3.00020-9"
+materials: ""
+toc: false
+categories:
+  - Fish
+
+---
+
+## Citation
+
+> Susanne E. Tanner, **Leo Barbut**, Florian Berg, Audrey M. Darnaude, Isabel Domingos, Ana M. Faria, Ewan Hunter, Patricia Lastra Luque, Timothy Loher, Matthew McMillan, Bernardo R. Quintella, Igor Arregui, Haritz Arrizabalaga, Martin Cabello de los Cobos, Patrick Reis-Santos. Chapter 5 - Fish movement. Editor(s): Henrique Cabral, Mario Lepage, Jérémy Lobry, Olivier Le Pape, Ecology of Marine Fish, Academic Press, 2025, Pages 91-117, ISBN 9780323990363.
+
+## Abstract
+
+Fish movements have long intrigued ecologists due to their complexity and far-reaching implications on survival, reproduction, and population dynamics. Advancements in tracking technologies, including emerging electronic and remote sensors and information derived from molecular, chemical, and isotopic markers naturally recorded in fish tissues, have propelled our understanding of where, when, and why individuals and populations move. Such tangible information on the direction, frequency, and timing of fish movements is key to supporting management, informing policy, and underpinning positive conservation outcomes. In this chapter, we aim to highlight the diversity of movement and migration strategies in fish, providing a blueprint of movement types at different spatial and temporal scales, as well as key methodologies and emerging approaches for studying fish movements. The goal is to broaden our understanding of how and why fish move, illustrated by representative and well-established case studies ranging from hourly or daily time steps, such as vertical migrations, to ontogenetic movements linking different life-history stages, all the way to transoceanic movements and diadromous migrations.

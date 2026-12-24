@@ -1,0 +1,25 @@
+---
+title: "The BiogeochemicAl Model for Hypoxic and Benthic Influenced areas: BAMHBI v1.0"
+type: "article"
+author: "Grégoire et al."
+year: "2026"
+publication: "Geoscientific Model Development"
+preprint: ""
+doi: "https://doi.org/10.5194/gmd-19-2137-2026"
+materials: ""
+toc: false
+categories:
+  - Modeling
+  - Biogeochemistry
+  
+---
+
+## Citation
+
+> Grégoire, M., Vandenbulcke, L., Chevalier, S., Choblet, M., Drozd, I., Grailet, J.-F., Ivanov, E., Macé, L., Verezemskaya, P., Yu, H., Alaerts, L., Randresihaja, N. R., Mangeleer, V., Maertens de Noordhout, G., **Capet, A.**, Meulders, C., Mouchet, A., Munhoven, G., and Soetaert, K. (2026), The BiogeochemicAl Model for Hypoxic and Benthic Influenced areas: BAMHBI v1.0. *Geosci. Model Dev.*, 19, 2137-2175.
+
+## Abstract
+
+This paper describes the ocean BiogeochemicAl Model for Hypoxic and Benthic Influenced areas (BAMHBI). BAMHBI is a moderate complexity marine biogeochemical model that describes the cycling of carbon, nitrogen, phosphorus, silicon and oxygen through the marine foodweb. It involves 22 state variables, extends from bacteria up to mesozooplankton and includes three phytoplankton functional types (PFTs), two zooplankton size-classes, a microbial loop with several classes of detritic materials. Five optional modules are available allowing to extend the model with the explicit modelling of Chlorophyll a (Chl a) in each PFT, benthic degradation, gelatinous dynamics, particles aggregation and the carbonate system. BAMHBI describes the degradation of organic matter according to oxygenation conditions using an approach similar to that used in the sediment to simulate early diagenesis. The model is particularly appropriate for modelling low oxygen environments and the generation of sulfidic waters. An optional benthic module solves the degradation of sedimentary organic matter and the benthic-pelagic fluxes of solutes using an efficient formulation based on meta-modelling.
+
+This paper describes in details model formulations, implementation and coupling with the physics. BAMHBI's code is written in Fortran and can be coupled with many hydrodynamical models. Two case studies of application of BAMHBI in the Black Sea are described. One describes the application of BAMHBI to simulate the biogeochemical dynamics of the northwestern shelf during the eutrophication period. In particular, the ability of BAMHBI to simulate the oxygen dynamics at seasonal and interannual scales is assessed with a focus on the simulation of bottom hypoxia. We highlight the results of the benthic modelling module and its ability to represent benthic-pelagic fluxes. The second case study compares the BAMHBI simulated Chl a, oxygen and nitrate dynamics in the deep sea with respect to biogeochemical Argo.

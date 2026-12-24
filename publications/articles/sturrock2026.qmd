@@ -1,0 +1,21 @@
+---
+title: "Methods to estimate marine functional connectivity: A primer"
+type: "article"
+author: "Sturrock et al."
+year: "2026"
+publication: "Ecological Applications"
+preprint: ""
+doi: "https://doi.org/10.1002/eap.70273"
+materials: ""
+toc: false
+categories:
+  - Connectivity
+---
+
+## Citation
+
+> Sturrock, A.M., Tanner, S. E., Arnaud-Haond, S., Aguzzi, J., Barboza, F. R., Beger, M., Blanco, A., Brophy, D., Carreton, M., Childs, A-R., Costantini, F., Gaggiotti, O.E., Gillanders, B.M., González-Irusta, J.M., Guizien, K., Guy-Haim, T., Haase, S., Hunter, E., Kotta, J., **Lacroix, G.**, Öztürk, R.Ç., Pérez-Ruzafa, A., Reis-Santos, P., Riginos, C., Rilov, G., Rinkevich, B., Rotllant, G., Secor, D.H., Smoliński, S., Trueman, C.N., Walther, B., Darnaude, A.M. (2026), Methods to estimate marine functional connectivity: A primer. *Ecological Applications*, 36(4), e70273.
+
+## Abstract
+
+Organism movement is a key process in the transfer of individuals, genes, functional traits, matter, and energy among habitat patches, at sea and across the land–sea interface. The resulting fluxes, collectively termed marine functional connectivity (MFC), underpin planetary health and an array of ecosystem services. The ecological and economic impacts of rapid environmental change, including climate change, overexploitation, habitat loss and fragmentation, and the global transport of nonindigenous species make accurate estimation and prediction of MFC patterns paramount. However, estimating MFC is challenging given the relative inaccessibility of the oceans and the small size of many of the organisms and life stages with the highest dispersal potential. Here, we provide a methodological roadmap to help researchers and stakeholders understand, use, and integrate different tools to estimate organism movement and connectivity, focusing on (1) tagging and telemetry, (2) analysis of chemical markers in body tissues and structures, (3) genetics, and (4) numerical modeling. We describe method strengths and weaknesses, and the spatiotemporal resolution and scale of resulting connectivity estimates. Ancillary and emerging methods to estimate MFC are also reviewed. We then present case studies that have successfully applied or integrated different methods, particularly to support (1) marine protected area design, (2) global change predictions, focusing on climate change and bioinvasions, and (3) fisheries management. Finally, we highlight methodological innovations and concepts that promise to transform MFC research in the future.

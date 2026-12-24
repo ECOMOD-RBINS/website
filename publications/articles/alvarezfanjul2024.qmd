@@ -1,0 +1,21 @@
+---
+title: "Promoting best practices in ocean forecasting through an Operational Readiness Level"
+type: "article"
+author: "Alvarez Fanjul et al."
+year: "2024"
+publication: "Frontiers in Marine Science"
+preprint: ""
+doi: "https://doi.org/10.3389/fmars.2024.1443284"
+materials: ""
+toc: false
+categories:
+  
+---
+
+## Citation
+
+> Alvarez Fanjul E, Ciliberti S, Pearlman J, Wilmer-Becker K, Bahurel P, Ardhuin F, Arnaud A, Azizzadenesheli K, Aznar R, Bell M, Bertino L, Behera S, Brassington G, Calewaert JB, **Capet A**, Chassignet E, Ciavatta S, Cirano M, Clementi E, Cornacchia L, Cossarini G, Coro G, Corney S, Davidson F, Drevillon M, Drillet Y, Dussurget R, El Serafy G, Fearon G, Fennel K, Ford D, Le Galloudec O, Huang X, Lellouche JM, Heimbach P, Hernandez F, Hogan P, Hoteit I, Joseph S, Josey S, Le Traon PY, Libralato S, Mancini M, Martin M, Matte P, McConnell T, Melet A, Miyazawa Y, Moore AM, Novellino A, O’Donncha F, Porter A, Qiao F, Regan H, Robert-Jones J, Sanikommu S, Schiller A, Siddorn J, Sotillo MG, Staneva J, Thomas-Courcoux C, Thupaki P, Tonani M, Garcia Valdecasas JM, Veitch J, von Schuckmann K, Wan L, Wilkin J, Zhong A and Zufic R (2024) Promoting best practices in ocean forecasting through an Operational Readiness Level. *Front. Mar. Sci.* 11, 1443284.
+
+## Abstract
+
+Predicting the ocean state in a reliable and interoperable way, while ensuring high-quality products, requires forecasting systems that synergistically combine science-based methodologies with advanced technologies for timely, user-oriented solutions. Achieving this objective necessitates the adoption of best practices when implementing ocean forecasting services, resulting in the proper design of system components and the capacity to evolve through different levels of complexity. The vision of OceanPrediction Decade Collaborative Center, endorsed by the UN Decade of Ocean Science for Sustainable Development 2021-2030, is to support this challenge by developing a “predicted ocean based on a shared and coordinated global effort” and by working within a collaborative framework that encompasses worldwide expertise in ocean science and technology. To measure the capacity of ocean forecasting systems, the OceanPrediction Decade Collaborative Center proposes a novel approach based on the definition of an Operational Readiness Level (ORL). This approach is designed to guide and promote the adoption of best practices by qualifying and quantifying the overall operational status. Considering three identified operational categories - production, validation, and data dissemination - the proposed ORL is computed through a cumulative scoring system. This method is determined by fulfilling specific criteria, starting from a given base level and progressively advancing to higher levels. The goal of ORL and the computed scores per operational category is to support ocean forecasters in using and producing ocean data, information, and knowledge. This is achieved through systems that attain progressively higher levels of readiness, accessibility, and interoperability by adopting best practices that will be linked to the future design of standards and tools. This paper discusses examples of the application of this methodology, concluding on the advantages of its adoption as a reference tool to encourage and endorse services in joining common frameworks.
